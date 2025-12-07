@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lu Archila Salgados</title>
+
+  <!-- Fonte Google -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header>
+    <nav class="nav">
+      <div class="logo">
+        <div class="logo-icon">Lu</div>
+        <div>Lu Archila Salgados</div>
+      </div>
+
+      <div class="nav-toggle" id="navToggle">☰</div>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+
+        <a
+          class="btn-nav"
+          href="https://wa.me/5518996735608?text=Ol%C3%A1%2C%20vi%20o%20seu%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20os%20salgados."
+          target="_blank"
+        >
+          Pedir pelo WhatsApp
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>
+          Salgados <span>fresquinhos</span> para o seu dia ficar mais gostoso.
+        </h1>
+        <p class="hero-subtitle">
+          Encomendas para festas, eventos, empresas ou aquele lanche em família.
+          Qualidade artesanal, recheios generosos e entrega combinada com você.
+        </p>
+
+        <div class="hero-badges">
+          <div class="badge">
+            <span class="badge-dot"></span>
+            Produção diária
+          </div>
+          <div class="badge">
+            +50 clientes satisfeitos
+          </div>
+          <div class="badge">
+            Kits para festas
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <button class="btn-primary" onclick="irParaWhatsApp()">
+            Fazer pedido agora
+            <span>⟶</span>
+          </button>
+          <button class="btn-ghost" onclick="scrollSuave('#cardapio')">
+            Ver cardápio
+          </button>
+        </div>
+
+        <p class="hero-note">
+          Atendemos sob encomenda. Peça com antecedência para garantir sua data. 🍩
+        </p>
+      </div>
+
+      <div class="hero-image-wrapper">
+        <div class="hero-card">
+          <img
+            class="hero-main-img"
+            src="https://images.pexels.com/photos/1352278/pexels-photo-1352278.jpeg?auto=compress&cs=tinysrgb&w=800"
+            alt="Bandeja de salgados variados"
+          />
+          <div class="hero-tag">
+            ⭐ Mais vendidos do mês
+          </div>
+          <div class="hero-mini-card">
+            <div class="hero-mini-dot"></div>
+            Entregas combinadas por WhatsApp
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARDÁPIO -->
+    <section class="section" id="cardapio">
+      <h2 class="section-title">Cardápio</h2>
+      <p class="section-subtitle">
+        Opções de salgados para todos os momentos. Para encomendas grandes, consulte nossas condições especiais de festa.
+      </p>
+
+      <div class="grid-produtos">
+        <!-- Produto 1 -->
+        <article class="card-produto">
+          <img
+            class="card-produto-img"
+            src="assets/salgados01.jpg"
+            alt="Coxinha de frango"
+          />
+          <div class="card-produto-header">
+            <h3>Coxinha de frango</h3>
+            <span class="tag-categoria">Clássico</span>
+          </div>
+          <p class="card-produto-desc">
+            Massa leve e crocante, recheada com frango desfiado temperado e cremoso.
+          </p>
+          <div class="card-produto-footer">
+            <div>
+              <div class="preco">R$ 45,00</div>
+              <div class="info-porcao">100 unidades (mini)</div>
+            </div>
+            <button class="btn-card" onclick="pedidoRapido('Coxinha de frango (100 un)')">
+              Pedir
+              <span>➜</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Produto 2 -->
+        <article class="card-produto">
+          <img
+            class="card-produto-img"
+            src="assets/salgados02.jpg"
+            alt="Bolinha de queijo"
+          />
+          <div class="card-produto-header">
+            <h3>Bolinha de queijo</h3>
+            <span class="tag-categoria">Queijo</span>
+          </div>
+          <p class="card-produto-desc">
+            Queijo derretendo por dentro, com casquinha dourada e crocante por fora.
+          </p>
+          <div class="card-produto-footer">
+            <div>
+              <div class="preco">R$ 48,00</div>
+              <div class="info-porcao">100 unidades (mini)</div>
+            </div>
+            <button class="btn-card" onclick="pedidoRapido('Bolinha de queijo (100 un)')">
+              Pedir
+              <span>➜</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Produto 3 -->
+        <article class="card-produto">
+          <img
+            class="card-produto-img"
+            src="assets/salgados03.jpg"
+            alt="Kibe recheado"
+          />
+          <div class="card-produto-header">
+            <h3>Kibe recheado</h3>
+            <span class="tag-categoria">Especiais</span>
+          </div>
+          <p class="card-produto-desc">
+            Kibe crocante por fora, suculento por dentro, recheado com queijo cremoso.
+          </p>
+          <div class="card-produto-footer">
+            <div>
+              <div class="preco">R$ 55,00</div>
+              <div class="info-porcao">100 unidades (mini)</div>
+            </div>
+            <button class="btn-card" onclick="pedidoRapido('Kibe recheado (100 un)')">
+              Pedir
+              <span>➜</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Produto 4 em diante (mantive todos para não mudar o layout) -->
+        <article class="card-produto">
+          <img
+            class="card-produto-img"
+            src="assets/salgados04.jpg"
+            alt="Combo Festa"
+          />
+          <div class="card-produto-header">
+            <h3>Combo Festa</h3>
+            <span class="tag-categoria">Kit</span>
+          </div>
+          <p class="card-produto-desc">
+            Combo com coxinha, bolinha de queijo, kibe e enroladinho. Ideal para aniversários.
+          </p>
+          <div class="card-produto-footer">
+            <div>
+              <div class="preco">R$ 160,00</div>
+              <div class="info-porcao">400 unidades sortidas</div>
+            </div>
+            <button class="btn-card" onclick="pedidoRapido('Combo Festa (400 un sortidas)')">
+              Pedir
+              <span>➜</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- repete a mesma estrutura pros outros combos -->
+        <article class="card-produto">
+          <img class="card-produto-img" src="assets/salgados05.jpg" alt="Combo Festa" />
+          <div class="card-produto-header">
+            <h3>Combo Festa</h3>
+            <span class="tag-categoria">Kit</span>
+          </div>
+          <p class="card-produto-desc">
+            Combo com coxinha, bolinha de queijo, kibe e enroladinho. Ideal para aniversários.
+          </p>
+          <div class="card-produto-footer">
+            <div>
+              <div class="preco">R$ 160,00</div>
+              <div class="info-porcao">400 unidades sortidas</div>
+            </div>
+            <button class="btn-card" onclick="pedidoRapido('Combo Festa (400 un sortidas)')">
+              Pedir
+              <span>➜</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="card-produto">
+          <img class="card-produto-img" src="assets/salgados06.jpg" alt="Combo Festa" />
+          <div class="card-produto-header">
+            <h3>Combo Festa</h3>
+            <span class="tag-categoria">Kit</span>
+          </div>
+          <p class="card-produto-desc">
+            Combo com coxinha, bolinha de queijo, kibe e enroladinho. Ideal para aniversários.
+          </p>
+          <div class="card-produto-footer">
+            <div>
+              <div class="preco">R$ 160,00</div>
+              <div class="info-porcao">400 unidades sortidas</div>
+            </div>
+            <button class="btn-card" onclick="pedidoRapido('Combo Festa (400 un sortidas)')">
+              Pedir
+              <span>➜</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- ... mantenha os demais artigos iguais (07 até 12) ... -->
+        <article class="card-produto">
+          <img class="card-produto-img" src="assets/salgados07.jpg" alt="Combo Festa" />
+          <div class="card-produto-header">
+            <h3>Combo Festa</h3>
+            <span class="tag-categoria">Kit</span>
+          </div>
+          <p class="card-produto-desc">
+            Combo com coxinha, bolinha de queijo, kibe e enroladinho. Ideal para aniversários.
+          </p>
+          <div class="card-produto-footer">
+            <div>
+              <div class="preco">R$ 160,00</div>
+              <div class="info-porcao">400 unidades sortidas</div>
+            </div>
+            <button class="btn-card" onclick="pedidoRapido('Combo Festa (400 un sortidas)')">
+              Pedir
+              <span>➜</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="card-produto">
+          <img class="card-produto-img" src="assets/salgados08.jpg" alt="Combo Festa" />
+          <div class="card-produto-header">
+            <h3>Combo Festa</h3>
+            <span class="tag-categoria">Kit</span>
+          </div>
+          <p class="card-produto-desc">
+            Combo com coxinha, bolinha de queijo, kibe e enroladinho. Ideal para aniversários.
+          </p>
+          <div class="card-produto-footer">
+            <div>
+              <div class="preco">R$ 160,00</div>
+              <div class="info-porcao">400 unidades sortidas</div>
+            </div>
+            <button class="btn-card" onclick="pedidoRapido('Combo Festa (400 un sortidas)')">
+              Pedir
+              <span>➜</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="card-produto">
+          <img class="card-produto-img" src="assets/salgados09.jpg" alt="Combo Festa" />
+          <div class="card-produto-header">
+            <h3>Combo Festa</h3>
+            <span class="tag-categoria">Kit</span>
+          </div>
+          <p class="card-produto-desc">
+            Combo com coxinha, bolinha de queijo, kibe e enroladinho. Ideal para aniversários.
+          </p>
+          <div class="card-produto-footer">
+            <div>
+              <div class="preco">R$ 160,00</div>
+              <div class="info-porcao">400 unidades sortidas</div>
+            </div>
+            <button class="btn-card" onclick="pedidoRapido('Combo Festa (400 un sortidas)')">
+              Pedir
+              <span>➜</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="card-produto">
+          <img class="card-produto-img" src="assets/salgados10.jpg" alt="Combo Festa" />
+          <div class="card-produto-header">
+            <h3>Combo Festa</h3>
+            <span class="tag-categoria">Kit</span>
+          </div>
+          <p class="card-produto-desc">
+            Combo com coxinha, bolinha de queijo, kibe e enroladinho. Ideal para aniversários.
+          </p>
+          <div class="card-produto-footer">
+            <div>
+              <div class="preco">R$ 160,00</div>
+              <div class="info-porcao">400 unidades sortidas</div>
+            </div>
+            <button class="btn-card" onclick="pedidoRapido('Combo Festa (400 un sortidas)')">
+              Pedir
+              <span>➜</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="card-produto">
+          <img class="card-produto-img" src="assets/salgados11.jpg" alt="Combo Festa" />
+          <div class="card-produto-header">
+            <h3>Combo Festa</h3>
+            <span class="tag-categoria">Kit</span>
+          </div>
+          <p class="card-produto-desc">
+            Combo com coxinha, bolinha de queijo, kibe e enroladinho. Ideal para aniversários.
+          </p>
+          <div class="card-produto-footer">
+            <div>
+              <div class="preco">R$ 160,00</div>
+              <div class="info-porcao">400 unidades sortidas</div>
+            </div>
+            <button class="btn-card" onclick="pedidoRapido('Combo Festa (400 un sortidas)')">
+              Pedir
+              <span>➜</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="card-produto">
+          <img class="card-produto-img" src="assets/salgados12.jpg" alt="Combo Festa" />
+          <div class="card-produto-header">
+            <h3>Combo Festa</h3>
+            <span class="tag-categoria">Kit</span>
+          </div>
+          <p class="card-produto-desc">
+            Combo com coxinha, bolinha de queijo, kibe e enroladinho. Ideal para aniversários.
+          </p>
+          <div class="card-produto-footer">
+            <div>
+              <div class="preco">R$ 160,00</div>
+              <div class="info-porcao">400 unidades sortidas</div>
+            </div>
+            <button class="btn-card" onclick="pedidoRapido('Combo Festa (400 un sortidas)')">
+              Pedir
+              <span>➜</span>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section" id="sobre">
+      <h2 class="section-title">Sobre a Lu Archila Salgados</h2>
+      <p class="section-subtitle">
+        Salgados artesanais feitos com carinho, ingredientes selecionados e muito sabor.
+      </p>
+
+      <div class="sobre-layout">
+        <div class="sobre-texto">
+          <p>
+            A Lu Archila Salgados nasceu do amor por receber pessoas e servir comida boa.
+            Cada salgado é preparado com cuidado, pensando na sua festa, no seu café da tarde
+            ou naquele momento especial em família.
+          </p>
+          <p>
+            Trabalhamos sob encomenda para garantir fresquinhos, crocantes e recheados na medida certa.
+          </p>
+
+          <div class="sobre-lista">
+            <div class="sobre-item">
+              <strong>Receitas especiais</strong>
+              Massa leve, recheios bem temperados e ingredientes frescos.
+            </div>
+            <div class="sobre-item">
+              <strong>Encomendas personalizadas</strong>
+              Montamos kits de acordo com o seu evento.
+            </div>
+            <div class="sobre-item">
+              <strong>Atendimento por WhatsApp</strong>
+              Você combina tudo rapidinho pelo celular.
+            </div>
+          </div>
+        </div>
+
+        <div class="sobre-foto">
+          Aqui poderia ter uma foto sua, da cozinha ou dos salgados,
+          para deixar o site ainda mais próximo do cliente. 😊
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="section" id="contato">
+      <h2 class="section-title">Contato</h2>
+      <p class="section-subtitle">
+        Fale com a gente para encomendas, dúvidas ou para montar um kit especial para sua festa.
+      </p>
+
+      <div class="contato-layout">
+        <form onsubmit="enviarFormulario(event)">
+          <div class="campo">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" required />
+          </div>
+
+          <div class="campo">
+            <label for="telefone">WhatsApp</label>
+            <input type="tel" id="telefone" />
+          </div>
+
+          <div class="campo">
+            <label for="tipo">Tipo de pedido</label>
+            <select id="tipo">
+              <option value="Encomenda">Encomenda</option>
+              <option value="Orçamento">Orçamento</option>
+              <option value="Dúvida">Dúvida</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" placeholder="Conte um pouco sobre o que você precisa."></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary">
+            Enviar pelo WhatsApp
+          </button>
+        </form>
+
+        <div class="info-contato">
+          <div class="info-box">
+            <div class="info-linha">
+              <strong>WhatsApp</strong>
+              <span>(18) 99673-5608</span>
+            </div>
+            <div class="info-linha">
+              <strong>Atendimento</strong>
+              <span>Segunda a sábado, horários combinados.</span>
+            </div>
+            <div class="info-linha">
+              <strong>Local</strong>
+              <span>Entrega combinada em comum acordo com o cliente.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- BOTÃO WHATSAPP FIXO -->
+  <button class="btn-whatsapp-fixo" onclick="irParaWhatsApp()">
+    <span>💬</span>
+    Falar no WhatsApp
+  </button>
+
+  <!-- RODAPÉ -->
+  <footer>
+    © <span id="anoAtual"></span> Lu Archila Salgados — Feito com carinho para o seu momento especial.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
